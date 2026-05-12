@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Harsh Suthar 👋
 
-<!--
-**harsh9818/harsh9818** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning Data Structures, Machine Learning, Android Development and GenAI.
 
-Here are some ideas to get you started:
+## Skills
+- C++
+- Python
+- Java
+- Android
+- Machine Learning
+- MERN Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Android Development
+- Deep Learning
+- GenAI
+- System Design
+
+## Projects
+- Plant Disease Detection using CNN
+- Query-Dependent Video Retrieval
+- AI Resume Builder
+
+Unique keyword: HarshBuildsAI
